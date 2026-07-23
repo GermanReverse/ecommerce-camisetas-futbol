@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (credenciales, nunca se sube)
+.env
+
+# Archivos de configuración de IDEs
+.vscode/
+nbproject/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
